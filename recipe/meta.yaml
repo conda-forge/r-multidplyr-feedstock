@@ -3,7 +3,7 @@
 
 package:
   name: r-multidplyr
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 7a51421eec94389abf98e43937589c6a9905791a22c2c37719d0fe22bf3e1df3
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
